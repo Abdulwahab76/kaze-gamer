@@ -1,0 +1,62 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-primary: #C4FF00;
+  --color-on-primary: #09090D;
+  --color-primary-container: #212B00;
+  --color-on-primary-container: #D8FF7B;
+  --color-secondary: #1E202B;
+  --color-on-secondary: #F4F4F8;
+  --color-secondary-container: #262836;
+  --color-on-secondary-container: #E2E4EE;
+  --color-tertiary: #D91B42;
+  --color-on-tertiary: #FFFFFF;
+  --color-error: #FFB4AB;
+  --color-on-error: #690005;
+  --color-background: #09090D;
+  --color-on-background: #F4F4F8;
+  --color-surface: #09090D;
+  --color-on-surface: #F4F4F8;
+  --color-surface-container-lowest: #060609;
+  --color-surface-container-low: #0E0F14;
+  --color-surface-container: #12131A;
+  --color-surface-container-high: #1A1C26;
+  --color-surface-container-highest: #232633;
+  --color-on-surface-variant: #A0A3B5;
+  --color-outline: #5C6075;
+  --color-outline-variant: #262836;
+  --color-neon-lime: #C4FF00;
+  --color-live-crimson: #D91B42;
+  --color-on-live-crimson: #FFFFFF;
+
+  --font-display: var(--font-mona-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-headline: var(--font-mona-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-title: var(--font-mona-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-body: var(--font-commissioner), ui-sans-serif, system-ui, sans-serif;
+  --font-label: var(--font-reddit-mono), ui-monospace, SFMono-Regular, monospace;
+}
+
+@keyframes kaze-marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.kaze-marquee-track {
+  display: flex;
+  width: max-content;
+  animation: kaze-marquee 28s linear infinite;
+}
+
+.kaze-marquee-track:hover {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .kaze-marquee-track {
+    animation: none;
+  }
+}

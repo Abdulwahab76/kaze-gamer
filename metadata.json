@@ -1,0 +1,6 @@
+{
+  "name": "KAZE — Competitive FPS Streamer & Esports Creator",
+  "description": "Official homepage for KAZE, competitive Apex Legends & Valorant streamer and EU Challenger creator based in Berlin.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
